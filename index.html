@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LexiGlow Dictionary</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <h1 class="logo">Lexi<span>Glow</span></h1>
+
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle Theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Find meanings, examples & pronunciations ✨</h2>
+      <p class="sub">
+        Search any word and get definitions instantly. Works with Dark Mode + Light Mode.
+      </p>
+    </section>
+
+    <section class="search-box">
+      <div class="input-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="wordInput" placeholder="Search a word..." />
+      </div>
+
+      <button class="btn" id="searchBtn">Search</button>
+    </section>
+
+    <section class="result" id="resultBox">
+      <div class="result-top">
+        <div>
+          <h3 id="wordTitle">Type a word 👆</h3>
+          <p class="phonetic" id="phoneticText"></p>
+        </div>
+
+        <button class="sound-btn" id="soundBtn" title="Play pronunciation" disabled>
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+      </div>
+
+      <div class="result-body">
+        <p class="meaning-title">Meaning</p>
+        <p class="meaning" id="meaningText">Your definition will show here.</p>
+
+        <p class="meaning-title">Example</p>
+        <p class="example" id="exampleText">Your example will show here.</p>
+
+        <div class="extras">
+          <p><strong>Part of Speech:</strong> <span id="posText">-</span></p>
+          <p><strong>Synonyms:</strong> <span id="synonymsText">-</span></p>
+        </div>
+      </div>
+
+      <p class="error" id="errorText"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by Stella  | LexiGlow Dictionary</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
